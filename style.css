@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* { /* Seletor universal: Aplica os estilos a todos os elementos da página. */
+    box-sizing: border-box; /* Propriedade: Garante que o padding e a borda não aumentem o tamanho total do elemento. */
+}
+
+:root { /* Pseudo-classe: Define variáveis CSS globais que podem ser reutilizadas em todo o documento. */
+    --primary-color: #2fff00; /* Variável: Define a cor primária (azul claro). #8ab4f8*/
+    --secondary-color: #2fff00; /* Variável: Define a cor secundária (cinza claro).#e8eaed  */
+    --tertiary-color: #9aa0a6; /* Variável: Define a cor terciária (cinza médio). */
+    --bg-color: #000000; /* Variável: Define a cor de fundo (cinza escuro). #202124 */
+}
+
+body { /* Seletor de tipo: Estiliza o elemento <body>. */
+    margin: 0; /* Propriedade: Remove a margem padrão do body. */
+    background: var(--bg-color); /* Propriedade: Define a cor de fundo usando a variável --bg-color. */
+    color: var(--secondary-color); /* Propriedade: Define a cor do texto padrão usando a variável --secondary-color. */
+    font-family: "Tinos", serif;
+}
+
+header { /* Seletor de tipo: Estiliza o elemento <header>. */
+    padding: 2rem 1rem; /* Propriedade: Define o espaçamento interno (2rem em cima/baixo, 1rem nos lados). */
+    display: flex; /* Propriedade: Habilita o layout flexbox para organizar os itens filhos. */
+    align-items: center; /* Propriedade: Alinha os itens flex verticalmente ao centro. */
+    justify-content: space-around; /* Propriedade: Distribui os itens flex com espaço igual ao redor deles. */
+    position: sticky; /* Propriedade: Mantém o cabeçalho fixo no topo da viewport ao rolar a página. */
+    top: 0; /* Propriedade: Define a posição do topo para o elemento 'sticky'. */
+    background: var(--bg-color); /* Propriedade: Define a cor de fundo do cabeçalho. */
+    z-index: 10; /* Propriedade: Define a ordem de empilhamento para que o cabeçalho fique sobre outros elementos. */
+    border-bottom: 1px solid var(--bg-color); /* Propriedade: Adiciona uma borda na parte inferior do cabeçalho. */
+    gap: 1rem; /* Propriedade: Define um espaçamento de 1rem entre os elementos flex. */
+}
+
+header h1 { /* Seletor descendente: Estiliza os elementos <h1> dentro do <header>. */
+    font-size: 1.5rem; /* Propriedade: Define o tamanho da fonte. */
+    margin: 0; /* Propriedade: Remove a margem padrão do h1. */
+    font-weight: 500; /* Propriedade: Define o peso da fonte como médio. */
+    white-space: nowrap; /* Propriedade: Impede que o texto quebre para a próxima linha. */
+}
+
+div input { /* Seletor descendente: Estiliza os elementos <input> dentro de uma <div>. */
+    padding: 0.375rem 0.75rem; /* Propriedade: Define o espaçamento interno do campo de input. */
+    border-radius: 1rem; /* Propriedade: Arredonda as bordas do input. */
+    border: 1px solid var(--tertiary-color); /* Propriedade: Define a borda com 1px de espessura e cor terciária. */
+    background: var(--bg-color); /* Propriedade: Define a cor de fundo do input. */
+    font-family: inherit; /* Propriedade: Faz o input herdar a família da fonte do seu elemento pai. */
+    font-size: 1.5rem; /* Propriedade: Define o tamanho da fonte do texto do input. */
+    transition: all 0.2s ease; /* Propriedade: Adiciona uma transição suave de 0.2s para todas as propriedades animáveis. */
+    width: 30rem; /* Propriedade: Define a largura do input. */
+    color: var(--secondary-color); /* Propriedade: Define a cor do texto digitado no input. */
+    margin-right: .5rem; /* Propriedade: Adiciona uma margem à direita do input. */
+}
+
+div input::placeholder { /* Pseudo-elemento: Estiliza o texto do placeholder do input. */
+    font-size: 1.2rem; /* Propriedade: Define o tamanho da fonte do placeholder. */
+    font-weight: 300; /* Propriedade: Define o peso da fonte do placeholder como leve. */
+    color: var(--tertiary-color); /* Propriedade: Define a cor do texto do placeholder. */
+}
+
+div input:focus { /* Pseudo-classe: Estiliza o input quando ele está em foco (selecionado). */
+    outline: none; /* Propriedade: Remove a borda de foco padrão do navegador. */
+    border-color: var(--bg-color); /* Propriedade: Muda a cor da borda ao focar. */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Propriedade: Adiciona uma sombra externa para indicar visualmente o foco. */
+}
+
+#botao-busca { /* Seletor de ID: Estiliza o elemento com o id="botao-busca". */
+    padding: 1rem 2rem; /* Propriedade: Define o espaçamento interno do botão. */
+    border-radius: 1rem; /* Propriedade: Arredonda as bordas do botão. */
+    border: none; /* Propriedade: Remove a borda padrão do botão. */
+    cursor: pointer; /* Propriedade: Muda o cursor para uma mão (indicando que é clicável) ao passar por cima. */
+    font-family: inherit; /* Propriedade: Faz o botão herdar a família da fonte do seu elemento pai. */
+    font-weight: 500; /* Propriedade: Define o peso da fonte como médio. */
+    font-size: 1rem; /* Propriedade: Define o tamanho da fonte do texto do botão. */
+    white-space: nowrap; /* Propriedade: Impede que o texto do botão quebre para a próxima linha. */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Propriedade: Adiciona uma transição suave para a cor de fundo e a cor do texto. */
+    background-color: var(--bg-color); /* Propriedade: Define a cor de fundo do botão. */
+    color: var(--secondary-color); /* Propriedade: Define a cor do texto do botão. */
+    border: 1px solid var(--bg-color); /* Propriedade: Adiciona uma borda sutil ao botão. */
+}
+
+#botao-busca:hover { /* Pseudo-classe: Estiliza o botão quando o cursor do mouse está sobre ele. */
+    background-color: var(--primary-color); /* Propriedade: Muda a cor de fundo ao passar o mouse. */
+    color: var(--bg-color); /* Propriedade: Muda a cor do texto ao passar o mouse. */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Propriedade: Adiciona uma sombra externa para dar destaque. */
+}
+
+#botao-busca:active { /* Pseudo-classe: Estiliza o botão durante o clique (quando está ativo). */
+    transform: scale(0.98); /* Propriedade: Cria um efeito de clique diminuindo ligeiramente o tamanho do botão. */
+}
+
+main { /* Seletor de tipo: Estiliza o elemento <main>. */
+    overflow-y: scroll; /* Propriedade: Adiciona uma barra de rolagem vertical se o conteúdo interno exceder a altura do main. */
+    max-width: 80rem; /* Propriedade: Define a largura máxima do conteúdo principal. */
+    margin: 0 auto; /* Propriedade: Centraliza o conteúdo principal horizontalmente na página. */
+    margin-top: 2rem; /* Propriedade: Adiciona uma margem no topo. */
+    height: calc(100vh - 10rem - 4rem); /* Propriedade: Calcula a altura para preencher o espaço restante da tela (altura da viewport - altura do header - altura do footer). */
+}
+
+article { /* Seletor de tipo: Estiliza os elementos <article>. */
+    background: none; /* Propriedade: Define o fundo como transparente. */
+    border-radius: 0; /* Propriedade: Remove o arredondamento das bordas. */
+    padding: 0; /* Propriedade: Remove o espaçamento interno (reset). */
+    padding: 0 1rem; /* Propriedade: Adiciona espaçamento interno nos lados esquerdo e direito. */
+    margin-bottom: 1.25rem; /* Propriedade: Adiciona uma margem na parte inferior para separar os artigos. */
+    box-shadow: none; /* Propriedade: Remove qualquer sombra do elemento. */
+    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Propriedade: Adiciona uma transição suave para a cor de fundo e da borda. */
+    border-bottom: 1px solid var(--bg-color); /* Propriedade: Adiciona uma linha de borda na parte inferior. */
+    padding-bottom: 1.5rem; /* Propriedade: Adiciona espaçamento interno na parte inferior. */
+}
+
+article:hover { /* Pseudo-classe: Estiliza o artigo quando o cursor do mouse está sobre ele. */
+    transform: scale(1.01); /* Propriedade: Aumenta ligeiramente o tamanho do artigo para dar um feedback visual. */
+    cursor: pointer; /* Propriedade: Muda o cursor para uma mão, indicando que o artigo é clicável. */
+}
+
+article h2 { /* Seletor descendente: Estiliza os títulos <h2> dentro dos artigos. */
+    margin-top: 0; /* Propriedade: Remove a margem superior padrão do h2. */
+    font-weight: 600; /* Propriedade: Define o peso da fonte como semi-negrito. */
+    font-size: 1.6rem; /* Propriedade: Define o tamanho da fonte do título. */
+    border-bottom: none; /* Propriedade: Remove a borda inferior. */
+    padding-bottom: 0; /* Propriedade: Remove o espaçamento interno inferior. */
+    margin-bottom: 0.25rem; /* Propriedade: Adiciona uma pequena margem inferior. */
+    color: var(--primary-color); /* Propriedade: Define a cor do texto do título usando a variável de cor primária. */
+}
+
+article p { /* Seletor descendente: Estiliza os parágrafos <p> dentro dos artigos. */
+    margin: 0.5rem 0; /* Propriedade: Define a margem superior e inferior. */
+    line-height: 1.6; /* Propriedade: Define a altura da linha para melhorar a legibilidade do texto. */
+    font-size: 1rem; /* Propriedade: Define o tamanho da fonte do parágrafo. */
+    margin-bottom: 0.5rem; /* Propriedade: Adiciona uma margem inferior. */
+    color: var(--secondary-color); /* Propriedade: Define a cor do texto do parágrafo. */
+}
+
+article p strong { /* Seletor descendente: Estiliza os elementos <strong> (negrito) dentro dos parágrafos dos artigos. */
+    color: var(--tertiary-color); /* Propriedade: Define a cor do texto em negrito. */
+    font-weight: 400; /* Propriedade: Define o peso da fonte como normal (sobrescreve o negrito padrão se necessário). */
+}
+
+article a { /* Seletor descendente: Estiliza os links <a> dentro dos artigos. */
+    color: var(--primary-color); /* Propriedade: Define a cor do link. */
+    text-decoration: none; /* Propriedade: Remove o sublinhado padrão dos links. */
+    font-weight: 200; /* Propriedade: Define o peso da fonte como extra-leve. */
+}
+
+article a:hover { /* Pseudo-classe: Estiliza o link do artigo quando o mouse está sobre ele. */
+    text-decoration: underline; /* Propriedade: Adiciona um sublinhado ao passar o mouse para indicar que é um link. */
+}
+
+.footer { /* Seletor de classe: Estiliza o elemento com a classe "footer". */
+    position: absolute; /* Propriedade: Define o posicionamento absoluto em relação ao elemento pai posicionado (neste caso, o body). */
+    bottom: 0; /* Propriedade: Alinha o rodapé na parte inferior da página. */
+    left: 0; /* Propriedade: Alinha o rodapé à esquerda da página. */
+    width: 100%; /* Propriedade: Faz o rodapé ocupar 100% da largura da página. */
+    color: var(--tertiary-color); /* Propriedade: Define a cor do texto do rodapé. */
+    background-color: var(--bg-color); /* Propriedade: Define a cor de fundo do rodapé. */
+    padding: 15px 20px; /* Propriedade: Define o espaçamento interno do rodapé. */
+    border-top: 1px solid #3c4043; /* Propriedade: Adiciona uma linha de borda na parte superior do rodapé. */
+    font-size: 0.8rem; /* Propriedade: Define o tamanho da fonte do texto no rodapé. */
+}
+
+.footer-location { /* Seletor de classe: Estiliza o elemento com a classe "footer-location". */
+    color: #9aa0a6; /* Propriedade: Define a cor do texto. */
+    margin-bottom: 10px; /* Propriedade: Adiciona uma margem inferior. */
+}
+
+.footer-links { /* Seletor de classe: Estiliza a lista de links no rodapé. */
+    list-style: none; /* Propriedade: Remove os marcadores (bolinhas) da lista. */
+    display: flex; /* Propriedade: Habilita o layout flexbox para alinhar os links. */
+    flex-wrap: wrap; /* Propriedade: Permite que os itens da lista quebrem para a próxima linha se não houver espaço. */
+    justify-content: center; /* Propriedade: Centraliza os links horizontalmente. */
+    gap: 15px; /* Propriedade: Define um espaçamento entre os links. */
+}
+
+.footer-links a { /* Seletor descendente: Estiliza os links <a> dentro da lista com classe "footer-links". */
+    color: var(--secondary-color); /* Propriedade: Define a cor do link. */
+    text-decoration: none; /* Propriedade: Remove o sublinhado padrão do link. */
+    transition: color 0.2s; /* Propriedade: Adiciona uma transição suave para a mudança de cor. */
+}
+
+.footer-links a:hover { /* Pseudo-classe: Estiliza o link do rodapé quando o mouse está sobre ele. */
+    color: var(--primary-color); /* Propriedade: Muda a cor do link ao passar o mouse para a cor primária. */
+}
+
+@media (max-width: 768px) { /* Regra @ (Media Query): Aplica os estilos a seguir em telas com largura máxima de 768px (tablets, celulares em paisagem). */
+    header { /* Seletor de tipo: Estilos para o cabeçalho em telas menores. */
+        flex-direction: column; /* Propriedade: Organiza os itens do cabeçalho em uma coluna vertical. */
+        padding: 1rem; /* Propriedade: Reduz o espaçamento interno do cabeçalho. */
+    }
+
+    header h1 { /* Seletor descendente: Estilos para o h1 no cabeçalho em telas menores. */
+        text-align: center; /* Propriedade: Centraliza o texto do título. */
+        margin-bottom: 1rem; /* Propriedade: Adiciona uma margem inferior para separar do campo de busca. */
+    }
+
+    div input { /* Seletor descendente: Estilos para o input em telas menores. */
+        width: 90vw; /* Propriedade: Define a largura do input como 90% da largura da viewport. */
+        font-size: 1.2rem; /* Propriedade: Reduz o tamanho da fonte do input. */
+    }
+
+    main { /* Seletor de tipo: Estilos para o main em telas menores. */
+        padding: 0 1rem; /* Propriedade: Adiciona espaçamento lateral para o conteúdo principal. */
+    }
+
+    article:hover { /* Pseudo-classe: Estilos para o article em telas menores. */
+        transform: none; /* Propriedade: Remove o efeito de escala ao passar o mouse em dispositivos de toque, onde 'hover' não é ideal. */
+    }
+}
+
+@media (max-width: 480px) { /* Regra @ (Media Query): Aplica os estilos a seguir em telas com largura máxima de 480px (celulares em retrato). */
+    header h1 { /* Seletor descendente: Estilos para o h1 em telas muito pequenas. */
+        font-size: 1rem; /* Propriedade: Reduz ainda mais o tamanho da fonte do título. */
+        max-width: 70%; /* Propriedade: Define uma largura máxima para evitar que o título ocupe toda a largura. */
+        word-wrap: break-word; /* Propriedade: Permite a quebra de palavras longas para evitar overflow. */
+    }
+
+    div input, /* Seletor agrupado: Aplica os mesmos estilos para o input e seu placeholder. */
+    div input::placeholder { /* Pseudo-elemento: Estilos para o placeholder em telas muito pequenas. */
+        font-size: 1rem; /* Propriedade: Reduz o tamanho da fonte para o input e seu placeholder. */
+    }
+
+    article h2 { /* Seletor descendente: Estilos para o h2 do artigo em telas muito pequenas. */
+        font-size: 1.3rem; /* Propriedade: Reduz o tamanho da fonte do título do artigo. */
+    }
+
+    div { /* Seletor de tipo: Estilos para a div do cabeçalho em telas muito pequenas. */
+        display: flex; /* Propriedade: Habilita o layout flexbox. */
+        align-items: center; /* Propriedade: Alinha os itens (input, botão) verticalmente ao centro. */
+        justify-content: center; /* Propriedade: Centraliza os itens horizontalmente. */
+        flex-direction: column; /* Propriedade: Organiza os itens em uma coluna. */
+        gap: 0.5rem; /* Propriedade: Define um espaçamento menor entre os itens. */
+    }
+
+    .footer { /* Seletor de classe: Estilos para o rodapé em telas muito pequenas. */
+        display: none; /* Propriedade: Oculta o rodapé para economizar espaço em telas pequenas. */
+    }
+
+    button { /* Seletor de tipo: Estilos para o botão em telas muito pequenas. */
+        margin-top: 1rem; /* Propriedade: Adiciona uma margem no topo para separá-lo do input. */
+    }
+}
