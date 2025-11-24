@@ -298,5 +298,221 @@
       "Frontend",
       "UI"
     ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem de programação orientada a objetos, multiplataforma, desenvolvida pela Sun Microsystems (agora Oracle). É uma das linguagens mais populares do mundo, especialmente para aplicações corporativas.",
+    "data_criacao": "1995",
+    "link": "https://www.java.com/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "JVM",
+      "Corporativo"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "Linguagem de programação de alto nível, interpretada, com foco em legibilidade de código e simplicidade. Amplamente usada em desenvolvimento web, ciência de dados, automação e IA.",
+    "data_criacao": "1991",
+    "link": "https://www.python.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Ciência de Dados",
+      "IA"
+    ]
+  },
+  {
+    "nome": "SQL",
+    "descricao": "Structured Query Language (Linguagem de Consulta Estruturada) é uma linguagem padrão para gerenciar e manipular bancos de dados relacionais.",
+    "data_criacao": "1974",
+    "link": "https://en.wikipedia.org/wiki/SQL",
+    "tags": [
+      "Linguagem de Consulta",
+      "Banco de Dados",
+      "Relacional",
+      "Dados"
+    ]
+  },
+  {
+    "nome": "C",
+    "descricao": "Linguagem de programação procedural de propósito geral, conhecida por sua eficiência e controle de baixo nível. Influenciou muitas outras linguagens.",
+    "data_criacao": "1972",
+    "link": "https://en.wikipedia.org/wiki/C_(programming_language)",
+    "tags": [
+      "Linguagem de Programação",
+      "Sistemas",
+      "Baixo Nível",
+      "Compilada"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descricao": "Linguagem de script do lado do servidor, amplamente utilizada para desenvolvimento web, especialmente em conjunto com sistemas de gerenciamento de conteúdo como o WordPress.",
+    "data_criacao": "1995",
+    "link": "https://www.php.net/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Web",
+      "Script"
+    ]
+  },
+  {
+    "nome": "Bash",
+    "descricao": "Shell do Unix e linguagem de comando, usado para interagir com o sistema operacional e automatizar tarefas através de scripts.",
+    "data_criacao": "1989",
+    "link": "https://www.gnu.org/software/bash/",
+    "tags": [
+      "Shell",
+      "Script",
+      "Automação",
+      "CLI"
+    ]
+  },
+  {
+    "nome": "PowerShell",
+    "descricao": "Framework de automação de tarefas e gerenciamento de configuração da Microsoft, consistindo em um shell de linha de comando e uma linguagem de script associada.",
+    "data_criacao": "2006",
+    "link": "https://docs.microsoft.com/powershell/",
+    "tags": [
+      "Shell",
+      "Script",
+      "Automação",
+      "Microsoft"
+    ]
+  },
+  {
+    "nome": "JavaScript",
+    "descricao": "Linguagem de programação de alto nível, interpretada, que é uma das tecnologias centrais da World Wide Web, juntamente com HTML e CSS. É usada principalmente no desenvolvimento web do lado do cliente.",
+    "data_criacao": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": [
+      "Linguagem de Programação",
+      "Frontend",
+      "Web",
+      "Script"
+    ]
+  },
+  {
+    "nome": "C++",
+    "descricao": "Linguagem de programação de propósito geral, multiparadigma, compilada. É uma extensão da linguagem C, amplamente usada em software de sistema, jogos, drivers e aplicações de alta performance.",
+    "data_criacao": "1985",
+    "link": "https://isocpp.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Sistemas",
+      "Jogos",
+      "Alta Performance"
+    ]
+  },
+  {
+    "nome": "Ruby",
+    "descricao": "Linguagem de programação interpretada, de alto nível e multiparadigma, com foco na simplicidade e produtividade. Conhecida pelo framework Ruby on Rails.",
+    "data_criacao": "1995",
+    "link": "https://www.ruby-lang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Web",
+      "Script"
+    ]
+  },
+  {
+    "nome": "R",
+    "descricao": "Linguagem de programação e ambiente de software livre para computação estatística e gráficos. Amplamente utilizada por estatísticos e cientistas de dados.",
+    "data_criacao": "1993",
+    "link": "https://www.r-project.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Ciência de Dados",
+      "Estatística",
+      "Análise de Dados"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação desenvolvida pelo Google, otimizada para construir aplicações rápidas em qualquer plataforma. É a linguagem por trás do framework Flutter.",
+    "data_criacao": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "Linguagem de Programação",
+      "Mobile",
+      "Flutter",
+      "Web"
+    ]
+  },
+  {
+    "nome": "Scala",
+    "descricao": "Linguagem de programação que combina programação orientada a objetos e funcional. Executa na JVM e é conhecida por seu uso em sistemas distribuídos e big data.",
+    "data_criacao": "2004",
+    "link": "https://www.scala-lang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "JVM",
+      "Funcional",
+      "Big Data"
+    ]
+  },
+  {
+    "nome": "Lua",
+    "descricao": "Linguagem de script leve, rápida e poderosa, frequentemente embutida em outras aplicações, especialmente em jogos (como Roblox e World of Warcraft).",
+    "data_criacao": "1993",
+    "link": "https://www.lua.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Script",
+      "Jogos",
+      "Embutida"
+    ]
+  },
+  {
+    "nome": "Perl",
+    "descricao": "Linguagem de programação de propósito geral, conhecida por sua poderosa capacidade de processamento de texto e expressões regulares. Foi muito popular para desenvolvimento web (CGI).",
+    "data_criacao": "1987",
+    "link": "https://www.perl.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Script",
+      "Processamento de Texto",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Objective-C",
+    "descricao": "Linguagem de programação orientada a objetos que foi a principal linguagem usada pela Apple para desenvolvimento em macOS e iOS antes da introdução do Swift.",
+    "data_criacao": "1984",
+    "link": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html",
+    "tags": [
+      "Linguagem de Programação",
+      "iOS",
+      "macOS",
+      "Apple"
+    ]
+  },
+  {
+    "nome": "Elixir",
+    "descricao": "Linguagem de programação funcional, concorrente e de propósito geral que roda na máquina virtual Erlang (BEAM). Ideal para sistemas distribuídos e de baixa latência.",
+    "data_criacao": "2012",
+    "link": "https://elixir-lang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Funcional",
+      "Concorrência",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "MATLAB",
+    "descricao": "Linguagem de programação de alto nível e ambiente interativo para computação numérica, visualização e programação. Amplamente usada em engenharia e ciência.",
+    "data_criacao": "1984",
+    "link": "https://www.mathworks.com/products/matlab.html",
+    "tags": [
+      "Linguagem de Programação",
+      "Computação Numérica",
+      "Engenharia",
+      "Ciência"
+    ]
   }
 ]

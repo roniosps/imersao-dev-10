@@ -21,14 +21,13 @@ body { /* Seletor de tipo: Estiliza o elemento <body>. */
 header { /* Seletor de tipo: Estiliza o elemento <header>. */
     padding: 2rem 1rem; /* Propriedade: Define o espaçamento interno (2rem em cima/baixo, 1rem nos lados). */
     display: flex; /* Propriedade: Habilita o layout flexbox para organizar os itens filhos. */
+    flex-direction: column;
     align-items: center; /* Propriedade: Alinha os itens flex verticalmente ao centro. */
-    justify-content: space-around; /* Propriedade: Distribui os itens flex com espaço igual ao redor deles. */
-    position: sticky; /* Propriedade: Mantém o cabeçalho fixo no topo da viewport ao rolar a página. */
+    position: relative; /* **MUDANÇA 1: Necessário para o posicionamento absoluto do filho** */
     top: 0; /* Propriedade: Define a posição do topo para o elemento 'sticky'. */
     background: var(--bg-color); /* Propriedade: Define a cor de fundo do cabeçalho. */
     z-index: 10; /* Propriedade: Define a ordem de empilhamento para que o cabeçalho fique sobre outros elementos. */
-    border-bottom: 1px solid var(--bg-color); /* Propriedade: Adiciona uma borda na parte inferior do cabeçalho. */
-    gap: 1rem; /* Propriedade: Define um espaçamento de 1rem entre os elementos flex. */
+    min-height: 350px; /* **MUDANÇA 2: Reserva o espaço vertical total desde o início** */
 }
 
 header h1 { /* Seletor descendente: Estiliza os elementos <h1> dentro do <header>. */
@@ -36,6 +35,27 @@ header h1 { /* Seletor descendente: Estiliza os elementos <h1> dentro do <header
     margin: 0; /* Propriedade: Remove a margem padrão do h1. */
     font-weight: 500; /* Propriedade: Define o peso da fonte como médio. */
     white-space: nowrap; /* Propriedade: Impede que o texto quebre para a próxima linha. */
+    white-space: pre-wrap; /* Permite quebras de linha com \n */
+}
+
+/* Seleciona a div que contém o input e o botão */
+header > div:last-of-type {
+    position: absolute; /* **MUDANÇA 3: Desacopla a caixa de busca do fluxo normal** */
+    bottom: 2rem;       /* **MUDANÇA 4: Fixa na parte inferior do header** */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#ascii-art {
+    font-family: monospace;
+    color: var(--primary-color);
+    font-size: 0.5rem; /* Tamanho pequeno para a arte caber na tela */
+    line-height: 1; /* Espaçamento entre linhas mais justo */
+    text-align: center;
+    margin-top: 1rem;
 }
 
 div input { /* Seletor descendente: Estiliza os elementos <input> dentro de uma <div>. */
@@ -144,6 +164,12 @@ article a { /* Seletor descendente: Estiliza os links <a> dentro dos artigos. */
 
 article a:hover { /* Pseudo-classe: Estiliza o link do artigo quando o mouse está sobre ele. */
     text-decoration: underline; /* Propriedade: Adiciona um sublinhado ao passar o mouse para indicar que é um link. */
+}
+
+.mensagem-erro {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 2rem;
 }
 
 .footer { /* Seletor de classe: Estiliza o elemento com a classe "footer". */
